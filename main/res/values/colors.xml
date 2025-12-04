@@ -1,0 +1,26 @@
+<resources>
+
+    <!-- TEXT COLORS -->
+    <color name="text_primary">#1E1E1E</color>
+    <color name="text_secondary">#616161</color>
+
+    <!-- BATTERY COLORS -->
+    <color name="battery_good">#4CAF50</color>     <!-- Green -->
+    <color name="battery_medium">#FFC107</color>   <!-- Yellow -->
+    <color name="battery_low">#F44336</color>      <!-- Red -->
+
+    <!-- ACCENT COLORS -->
+    <color name="accent_blue">#2962FF</color>
+
+    <!-- CARD SURFACES -->
+    <color name="surface_card">#FFFFFF</color>
+
+    <!-- GRADIENT COLORS FOR INTRO SCREEN -->
+    <color name="bg_soft_start">#A1C4FD</color>     <!-- light blue -->
+    <color name="bg_soft_middle">#B5D4FF</color>    <!-- softer blend -->
+    <color name="bg_soft_end">#C2E9FB</color>       <!-- very soft sky blue -->
+
+    <!-- OPTIONAL BACKGROUND BASE COLOR -->
+    <color name="bg_soft">#E3F2FD</color>
+
+</resources>

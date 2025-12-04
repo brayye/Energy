@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">EnergyMonitoring</string>
+    <string name="battery_voltage">Battery Voltage</string>
+    <string name="battery_current">Current</string>
+    <string name="power_output">Power Output</string>
+    <string name="battery_percentage">Battery Percentage</string>
+    <string name="weather_forecast">Weather Forecast</string>
+    <string name="sunlight_forecast">Sunlight Forecast</string>
+    <string name="charging_status">Charging Status</string>
+    <string name="not_charging">Not Charging</string>
+    <string name="charging">Charging</string>
+    <string name="volts">V</string>
+    <string name="amps">A</string>
+    <string name="watts">W</string>
+    <string name="percent">%</string>
+    <string name="loading_weather">Loading weather data…</string>
+    <string name="weather_error">Unable to fetch weather data</string>
+</resources>

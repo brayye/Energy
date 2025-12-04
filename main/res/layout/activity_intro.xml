@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Animated Background -->
+    <ImageView
+        android:id="@+id/animatedBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_gradient_anim" />
+
+    <!-- Floating Particles -->
+    <ImageView
+        android:id="@+id/particles"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.20"
+        android:scaleType="centerCrop"
+        android:src="@drawable/particles_vector" />
+
+    <!-- Sun Icon -->
+    <ImageView
+        android:id="@+id/sunIcon"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="180dp"
+        android:src="@drawable/sun_vector" />
+
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/goofyText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/sunIcon"
+        android:layout_marginTop="40dp"
+        android:text="Welcome to Eco Hub"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>

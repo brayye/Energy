@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="1920dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1920">
+
+    <!-- Light floating dots -->
+    <path android:fillColor="#40FFFFFF" android:pathData="M50,50a20,20 0 1,1 -0.1,0"/>
+    <path android:fillColor="#30FFFFFF" android:pathData="M300,400a15,15 0 1,1 -0.1,0"/>
+    <path android:fillColor="#25FFFFFF" android:pathData="M700,900a10,10 0 1,1 -0.1,0"/>
+    <path android:fillColor="#40FFFFFF" android:pathData="M900,200a25,25 0 1,1 -0.1,0"/>
+
+</vector>

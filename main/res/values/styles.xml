@@ -1,0 +1,9 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- window background applies behind activities -->
+        <item name="android:windowBackground">@drawable/soft_bg</item>
+
+        <!-- optional: status bar color -->
+        <item name="android:statusBarColor">@color/bg_soft_start</item>
+    </style>
+</resources>
